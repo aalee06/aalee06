@@ -1,16 +1,18 @@
-## Hi there 👋
+# hi, i'm Alejandro
 
-<!--
-**aalee06/aalee06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd year computer engineering student in Córdoba, Spain.
+i like backend and AI agents, and i build things step by step, tests first.
 
-Here are some ideas to get you started:
+## what i'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **agentes-visor** (name tbd): a desktop strip that shows what your Claude Code agents are doing, live.
+- **Fluxo**: an expense manager with a FastAPI API, SQLite, JWT login and Docker.
+
+## stack
+
+Python, FastAPI, SQLite, pytest, Docker, Git, Linux.
+Learning: TypeScript, agents and MCP.
+
+## find me
+
+Looking for an internship in 2027.
